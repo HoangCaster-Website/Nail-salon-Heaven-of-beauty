@@ -219,7 +219,7 @@ footer .footer-bottom{border:0}
 .videos-section{padding-top:60px;padding-bottom:65px}
 .videos-section .section-intro{margin-bottom:34px}
 .videos-section h2{font-size:clamp(40px,4vw,54px)}
-.reels-grid{max-width:1210px;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.reels-grid{max-width:1210px;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .extended-care{padding-top:55px}
 .extended-care .section-intro>p:last-child{max-width:560px;margin-left:auto;margin-right:auto}
 .lash-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:65px;align-items:center}

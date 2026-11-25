@@ -2,6 +2,12 @@
 
 Landing page bằng tiếng Séc cho Heaven of beauty tại Veveří 339/34, 602 00 Brno-střed: nehty, pedikúra, řasy, head spa và massage.
 
+## Cập nhật 25/11/2026
+
+- Thay ảnh nền ở hai thẻ “Kvalitní materiály” và “Čisté nástroje” bằng ảnh thật có sẵn của salon: `photo-04.webp` (1440 × 1440) và `salon/pedicure.webp` (1197 × 1600), thay cho nguồn nhỏ 368 × 656 và 400 × 225.
+- Thêm hai clip người dùng cung cấp: `salon-hygiene.mp4` và `tool-care.mp4`, giữ nguyên tệp gốc, có poster WebP trích từ video. Tổng cộng bảy clip; desktop chia bốn cột, điện thoại vuốt ngang như trước. Cập nhật phiên bản CSS để tải bố cục mới.
+- Kiểm tra Chromium ở 320, 390, 768 và 1440 px: không tràn ngang, ảnh mới tải đúng, không có lỗi JavaScript/HTTP. Cả bảy clip phát/dừng được ở 390 và 1440 px; menu điện thoại, tự phát và dừng video khi ra ngoài màn hình hoạt động. Đã kiểm tra đường dẫn tài nguyên dưới thư mục con như GitHub Pages; `index.html` vẫn ở thư mục gốc.
+
 ## Chạy thử
 
 Mở `index.html` hoặc chạy `python -m http.server 4173 --bind 127.0.0.1` trong thư mục dự án, rồi mở http://127.0.0.1:4173. Website tĩnh, không cần build.
